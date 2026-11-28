@@ -3590,4 +3590,85 @@ footer strong {
   margin: 0 0 15px;
   color: var(--muted);
 }
-.flash-area{scroll-margin-top:20px}.material-sources summary{touch-action:manipulation;user-select:none;-webkit-user-select:none}html{scroll-padding-bottom:110px}
+.flash-area {
+  scroll-margin-top: 20px;
+}
+.material-sources summary {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+html {
+  scroll-padding-bottom: 110px;
+}
+.material-related,
+.material-misconception,
+.material-practice {
+  margin-top: 26px;
+}
+.material-related ul,
+.material-example ul {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 12px 0 0;
+  padding-left: 22px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--text);
+}
+.material-related li::marker,
+.material-example li::marker {
+  color: var(--primary);
+}
+.material-misconception {
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--plum-500);
+  background: var(--surface-soft);
+}
+.material-misconception p,
+.material-practice p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: var(--text);
+}
+.material-practice {
+  padding: 22px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+.practice-hint {
+  margin-top: 12px;
+}
+.practice-hint summary {
+  min-height: 48px;
+  padding: 12px 0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.practice-hint summary:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+.practice-hint[open] p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .material-related ul,
+  .material-example ul {
+    padding-left: 19px;
+  }
+  .material-misconception,
+  .material-practice {
+    padding: 18px;
+  }
+}

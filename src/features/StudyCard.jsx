@@ -72,6 +72,14 @@ export default function StudyCard({
                 <li key={p}>{p}</li>
               ))}
             </ul>
+            <section className="material-related" aria-label="Konsep terkait">
+              <h3>Konsep terkait</h3>
+              <ul>
+                {materi.pengayaan.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
+            </section>
             {materi.bacaan && (
               <section className="material-recitation" aria-label="Bacaan doa">
                 <p lang="ar" dir="rtl" className="arabic">
@@ -82,8 +90,30 @@ export default function StudyCard({
               </section>
             )}
             <section className="material-example">
-              <h3>Contoh</h3>
-              <p>{materi.contoh}</p>
+              <h3>Contoh penerapan</h3>
+              <ul>
+                {materi.contohVariasi.map((p) => (
+                  <li key={p}>{p}</li>
+                ))}
+              </ul>
+            </section>
+            <section
+              className="material-misconception"
+              aria-label="Kesalahan umum"
+            >
+              <h3>Kesalahan umum</h3>
+              <p>{materi.kesalahanUmum}</p>
+            </section>
+            <section
+              className="material-practice"
+              aria-label="Latihan pemahaman"
+            >
+              <h3>Latihan pemahaman</h3>
+              <p>{materi.latihan.pertanyaan}</p>
+              <details className="practice-hint">
+                <summary>Petunjuk berpikir</summary>
+                <p>{materi.latihan.petunjuk}</p>
+              </details>
             </section>
             {materi.rujukan.length > 0 && (
               <details className="material-sources">

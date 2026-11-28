@@ -72,3 +72,19 @@ Kartu belajar memuat 77 materi: Fiqih 14, IPAS 15, Pendidikan Pancasila 11, Seja
 Konten tambahan disimpan di `src/data/materi.js`, dipetakan berdasarkan kode TP. Komponen `src/features/StudyCard.jsx` menampilkan materi, contoh, bacaan Arab/Latin/arti bila relevan, serta tautan rujukan. Rujukan mencakup BAZNAS, Al-Qur’an, hadis, BPIP, buku Kementerian Agama, dan British Council.
 
 Pilih mapel, kemudian pilih TP atau gunakan tombol navigasi/swipe. Tombol Lihat TP dan indikator menampilkan acuan asli. Sudah paham menandai semua indikator dalam TP tersebut; Ulangi lagi menghapus tanda belajar untuk indikator TP itu. Keduanya memajukan kartu. Checklist per indikator tetap dapat diatur melalui detail mapel. Data progres lama tetap memakai ID yang sama.
+
+## Revisi materi berdasarkan dokumen penilaian
+
+Materi direvisi dengan mencocokkan cakupan tujuh PDF yang diberikan guru terhadap TP. PDF memuat kisi-kisi, kunci, dan pembahasan; bukan seluruh naskah soal lengkap. Dokumen tersebut dipakai untuk menilai cakupan dan kedalaman, sementara TP tetap menjadi dasar materi.
+
+Setiap materi memiliki konsep inti, dua konsep terkait, dua contoh penerapan, kesalahan umum, dan latihan terbuka. Petunjuk berpikir membantu proses penalaran tanpa menampilkan jawaban ujian. Contoh mengganti konteks, objek, dan angka; fakta pokok seperti istilah, dalil, dan kronologi tetap dijelaskan secara benar.
+
+Teks TP, indikator, ID progres, dan komposisi soal tidak diubah. Dokumen penilaian asli, hasil OCR, kunci, serta pemetaan internal tidak disertakan dalam aplikasi, ZIP distribusi, atau repository. Rujukan publik pada kartu tetap dapat dibuka.
+
+Jalankan pemeriksaan kelengkapan materi dengan:
+
+```sh
+npm run check:content
+```
+
+Pemeriksaan ini memvalidasi pemetaan semua TP, kelengkapan bagian materi, keunikan contoh, rujukan, dan penanda naskah penilaian. Pemeriksaan pedagogis serta perbandingan konteks tetap membutuhkan pembacaan manusia.

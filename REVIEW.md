@@ -86,3 +86,36 @@ Label di samping logo buku menjadi Kisi-Kisi. Teks motivasi yang disebutkan peng
 - Viewport 360px dan 1440px diperiksa tanpa overflow horizontal. Teks materi 16px dan bacaan Arab memakai dir=rtl. Uji perangkat fisik tetap belum dilakukan.
 - Uji progres pada FIQIH-5.3: kedua indikator berubah menjadi sudah dipelajari, tetap tersimpan setelah reload, lalu dikembalikan ke status sebelum uji. Tidak ada error/warning console dalam alur uji.
 - Materi ialah penjelasan tambahan sesuai cakupan TP, bukan salinan dari buku guru sekolah. Materi IPAS, seni, dan contoh penerapan dirumuskan sebagai penjelasan dasar; tautan rujukan ditampilkan untuk pokok yang diperiksa dari sumber.
+
+## Revisi materi berdasarkan tujuh PDF - 29 November 2026
+
+### Pembacaan dan pemetaan
+
+Tujuh PDF, total 43 halaman, diperiksa melalui ekstraksi teks, OCR lokal, dan peninjauan gambar halaman pembahasan. Ekstraksi teks biasa tidak menangkap sebagian besar isi karena banyak materi berupa gambar. Berkas memuat kisi-kisi, kunci, pedoman penskoran, serta pembahasan; tidak diperlakukan sebagai naskah soal lengkap.
+
+Cakupan dipetakan ke 77 TP dan tingkat kognitif pada 140 indikator. Kode Inggris ganda tetap memakai a/b sesuai data awal. Pemetaan kerja dan dokumen penilaian disimpan di luar folder aplikasi serta tidak diunggah ke repository atau situs.
+
+### Hasil revisi pedagogis
+
+- Semua 77 kartu dilengkapi konsep terkait, dua contoh penerapan, kesalahan umum, dan latihan terbuka dengan petunjuk berpikir.
+- Total tersedia 154 contoh unik dan 77 latihan. Contoh lama yang terlalu dekat dengan pembahasan diganti dengan konteks, objek, atau angka lain.
+- Fiqih menghubungkan pengertian, ketentuan, dalil, tata cara, dan manfaat; perhitungan membahas kekurangan, kecukupan, dan kelebihan.
+- IPAS memperluas hubungan sebab-akibat, ragam usaha, laporan berbasis pengamatan, pilihan teknik pemisahan, dan dampak lingkungan.
+- Pancasila mengaitkan sejarah dengan peran lembaga, nilai dengan alasan tindakan, serta hak dan kewajiban dalam beragam lingkungan.
+- Sejarah Islam membahas urutan, fungsi kebijakan, keteladanan, orientasi geografis, dan dampak bertahap; tidak menggunakan petunjuk warna peta ujian.
+- Seni Rupa mencakup perbandingan teknik, pengamatan dan imajinasi, ritme selain pola satu-satu, keseimbangan tidak simetris, serta alasan pilihan karya.
+- Bahasa Inggris memperluas kosakata, penyesuaian kebutuhan, hubungan letak bertingkat, between/next to, dan petunjuk rute alternatif.
+- Doa menghubungkan bacaan serta makna dengan adab, penilaian keadaan, dan tanggung jawab sehari-hari.
+- Dalil tambahan diperiksa pada Al-Baqarah 267, Muslim 1005, dan Abu Dawud 1609; tautan rujukan publik disertakan.
+
+### Pemeriksaan konten dan UI
+
+- `npm run check:content` lulus: semua kode TP memiliki materi lengkap, seluruh contoh unik, dan rujukan valid.
+- Pemeriksaan tambahan terhadap hasil OCR tidak menemukan salinan 14 kata berturut-turut dari dokumen sumber pada contoh baru. Ini hanya pemeriksaan kesamaan teks, bukan jaminan otomatis kualitas pedagogis. Konteks contoh ditinjau secara manual pula.
+- Teks TP dan indikator asli tidak berubah. Tidak ada PDF asli, hasil OCR, tabel kunci, nomor jawaban, atau pedoman skor baru yang dimasukkan ke kartu.
+- Browser menelusuri semua 77 pilihan TP pada tujuh mapel: masing-masing menampilkan dua konsep terkait, dua contoh, kesalahan umum, dan latihan.
+- Petunjuk berpikir dapat dibuka dan ditutup dengan elemen details/summary; sisi TP/indikator tetap tersedia.
+- UI/UX Pro Max: hierarki bagian jelas, token dan kontras konsisten, teks materi 16px, dan fokus keyboard untuk summary.
+- mobile-native: tidak ada tinggi tetap yang memotong isi; gulir vertikal tetap bekerja; summary tidak memulai swipe kartu; tombol memiliki ukuran yang memadai.
+- Pemeriksaan 360px dan 1440px tidak menemukan overflow horizontal. Console pada alur pemeriksaan tidak mencatat error atau warning.
+- Uji HP fisik dan skor Lighthouse masih belum terverifikasi sebagaimana batas pemeriksaan sebelumnya. Tidak dibuat klaim baru mengenai kedua hal itu.
