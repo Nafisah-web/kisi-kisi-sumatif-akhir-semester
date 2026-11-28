@@ -3672,3 +3672,72 @@ html {
     padding: 18px;
   }
 }
+
+/* Perataan mengikuti peran teks; baris terakhir paragraf tetap rata kiri. */
+.material-points li,
+.material-related li,
+.material-example li,
+.material-misconception p,
+.material-practice p,
+.material-recitation p:not(.arabic),
+.material-indicators p,
+.indicator-copy > span,
+.accordion h3 button > span:first-child,
+.results article > h3,
+.flashcard.material-card.flipped .material-body h2,
+.print-subject tbody td:nth-child(2),
+.print-subject tbody td:nth-child(3) {
+  text-align: justify;
+  text-align-last: start;
+  text-justify: inter-word;
+  word-spacing: normal;
+  overflow-wrap: break-word;
+}
+.material-heading {
+  justify-content: center;
+  text-align: center;
+}
+.material-body h2 {
+  text-align: center;
+  text-wrap: balance;
+}
+.material-body h3,
+.material-sources,
+.practice-hint summary,
+.material-indicators small,
+.accordion h3 small {
+  text-align: start;
+  text-align-last: auto;
+}
+.material-recitation .arabic {
+  text-align: center;
+  text-align-last: auto;
+}
+.button,
+.icon-button,
+.flash-meta,
+.flash-navigation,
+.flash-actions,
+.study-progress-note,
+.stat strong,
+.stat b,
+.print-subject header,
+.print-subject th,
+.print-subject tbody td:first-child,
+.print-subject tbody td:last-child,
+.signatures p {
+  text-align: center;
+}
+.print-subject th,
+.print-subject tbody td:first-child,
+.print-subject tbody td:last-child {
+  vertical-align: top;
+}
+footer,
+footer p,
+footer > span {
+  text-align: center;
+}
+.indicator-copy > span:not(.badge) {
+  align-self: stretch;
+}

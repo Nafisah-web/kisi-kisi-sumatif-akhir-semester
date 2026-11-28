@@ -83,14 +83,14 @@ export const materiPerTp = {
     poin: [
       "Zakat fitri adalah zakat yang berkaitan dengan berakhirnya puasa Ramadan. Zakat ini berupa makanan pokok untuk diberikan kepada penerima yang berhak.",
       "Hukumnya wajib bagi Muslim yang memenuhi syarat. Orang tua menunaikannya untuk anggota keluarga yang menjadi tanggungannya.",
-      "Hadis Ibnu Umar dalam riwayat al-Bukhari 1503 menjelaskan kewajiban satu sha’ makanan dan penunaiannya sebelum salat Id.",
+      "Hadis Ibnu Umar dalam riwayat al-Bukhari 1503 menjelaskan kewajiban satu sha’ makanan sebelum salat Id. Sha’ adalah satuan takaran makanan yang digunakan pada masa Rasulullah.",
     ],
     contoh:
       "Satu keluarga mencatat siapa saja yang menjadi tanggungannya sebelum menentukan banyak makanan pokok yang disiapkan. Pencatatan membantu menunaikan kewajiban dengan tertib.",
     rujukan: ["fitri", "hikmahFitri"],
     bacaan: null,
     pengayaan: [
-      "Zakat fitri menghubungkan ibadah pribadi dengan tanggung jawab sosial. Tujuannya mencakup penyucian orang yang berpuasa dan bantuan makanan bagi yang membutuhkan.",
+      "Zakat fitri adalah ibadah yang juga membantu orang lain. Zakat ini menyucikan orang yang berpuasa dari kekurangan selama puasa dan menyediakan makanan bagi yang membutuhkan.",
       "Bedakan pengertian zakat fitri, hukum menunaikannya, waktu pelaksanaan, dan hikmahnya. Keempat hal ini saling berkaitan, tetapi menjawab pertanyaan yang berbeda.",
     ],
     contohVariasi: [
@@ -101,16 +101,16 @@ export const materiPerTp = {
       "Menganggap setiap pembagian makanan sebagai zakat fitri. Perhatikan jenis kewajiban, niat, waktu, dan penerimanya.",
     latihan: {
       pertanyaan:
-        "Jelaskan hubungan antara kewajiban zakat fitri dan kepedulian kepada masyarakat. Mengapa pengertiannya perlu dipahami sebelum mempraktikkannya?",
+        "Mengapa zakat fitri dapat membantu orang lain? Jelaskan manfaatnya bagi orang yang memberi dan menerima.",
       petunjuk:
-        "Mulai dari apa yang ditunaikan dan oleh siapa, lalu hubungkan tujuan ibadah dengan manfaat sosial.",
+        "Pikirkan siapa yang memberi zakat, siapa yang menerimanya, dan kebutuhan apa yang terbantu.",
     },
   },
   "FIQIH-5.2": {
     judul: "Syarat dan rukun zakat fitri",
     poin: [
-      "Syarat wajibnya antara lain beragama Islam, hidup ketika akhir Ramadan memasuki Syawal, dan mempunyai kelebihan makanan untuk kebutuhan diri serta tanggungan pada malam dan hari Idulfitri.",
-      "Dalam pembelajaran fikih dasar, unsur yang diperhatikan ialah orang yang menunaikan, niat, makanan yang dikeluarkan, serta penerima yang berhak.",
+      "Syarat wajib zakat fitri antara lain beragama Islam dan masih hidup saat Ramadan berakhir dan Syawal dimulai. Orang tersebut juga memiliki makanan lebih setelah kebutuhan diri dan keluarganya terpenuhi pada malam dan hari Idulfitri.",
+      "Saat menunaikan zakat, perhatikan siapa yang memberi, niatnya, makanan yang diberikan, dan siapa yang berhak menerima.",
       "Niat membedakan zakat dari pemberian biasa. Niat berada dalam hati ketika menyiapkan atau menyerahkan zakat.",
     ],
     contoh:
@@ -118,7 +118,7 @@ export const materiPerTp = {
     rujukan: ["zakat"],
     bacaan: null,
     pengayaan: [
-      "Syarat wajib menjelaskan siapa yang terkena kewajiban; rukun berkaitan dengan unsur pelaksanaannya. Niat merupakan unsur penting dalam menunaikan zakat.",
+      "Syarat wajib menjelaskan siapa yang wajib berzakat. Rukun menjelaskan bagian yang harus ada saat zakat ditunaikan. Salah satunya adalah niat.",
       "Periksa keadaan keluarga secara utuh. Mempunyai banyak barang tidak selalu berarti memiliki kelebihan kebutuhan pokok untuk hari raya.",
     ],
     contohVariasi: [
@@ -129,16 +129,16 @@ export const materiPerTp = {
       "Menukar syarat wajib dengan rukun, atau menentukan kemampuan hanya dari penampilan luar keluarga.",
     latihan: {
       pertanyaan:
-        "Buat bagan sederhana yang memisahkan syarat wajib dan unsur pelaksanaan zakat fitri. Jelaskan kedudukan niat pada baganmu.",
+        "Buat bagan sederhana yang memisahkan syarat wajib dan unsur pelaksanaan zakat fitri. Tunjukkan letak niat pada baganmu dan jelaskan alasannya.",
       petunjuk:
-        "Tanyakan apakah suatu unsur menjelaskan keadaan orang yang berkewajiban atau tindakan saat menunaikannya.",
+        "Pisahkan syarat orang yang wajib berzakat dari hal yang dilakukan saat menunaikan zakat.",
     },
   },
   "FIQIH-5.3": {
     judul: "Menghitung kebutuhan zakat fitri",
     poin: [
       "Ketentuan asal zakat fitri ialah satu sha’ makanan pokok per orang. Dalam contoh perhitungan BAZNAS digunakan 2,5 kg beras per orang.",
-      "Rumus kebutuhan keluarga: jumlah anggota yang ditanggung × takaran per orang. Gunakan takaran yang ditetapkan dalam pembelajaran dan pastikan satuannya konsisten.",
+      "Rumus kebutuhan keluarga: jumlah anggota yang ditanggung × takaran per orang. Gunakan takaran yang ditetapkan dalam pembelajaran dan gunakan satuan yang sama.",
       "Untuk mengetahui kekurangan, kurangi kebutuhan total dengan persediaan yang ada. Jangan mencampur satuan kilogram dan liter dalam satu hitungan.",
     ],
     contoh:
@@ -146,8 +146,8 @@ export const materiPerTp = {
     rujukan: ["zakat"],
     bacaan: null,
     pengayaan: [
-      "Perhitungan dapat menghasilkan kekurangan, kecukupan tepat, atau kelebihan persediaan. Periksa ketiganya dengan membandingkan kebutuhan dan persediaan.",
-      "Nyatakan setiap hasil dengan satuan. Takaran per orang dikalikan jumlah jiwa, sedangkan selisih dihitung setelah kebutuhan total diketahui.",
+      "Beras yang tersedia bisa kurang, pas, atau lebih. Bandingkan beras yang dibutuhkan dengan beras yang sudah ada.",
+      "Tuliskan satuan kg pada hasil hitungan. Hitung kebutuhan semua orang dahulu. Setelah itu, hitung selisihnya dengan beras yang sudah tersedia.",
     ],
     contohVariasi: [
       "Jika latihan memakai takaran 2,5 kg untuk tujuh jiwa, kebutuhan totalnya 17,5 kg. Cadangan 20 kg berarti ada kelebihan 2,5 kg dari kebutuhan zakat tersebut.",
@@ -174,7 +174,7 @@ export const materiPerTp = {
     rujukan: ["fitri"],
     bacaan: null,
     pengayaan: [
-      "Praktik perlu runtut: memeriksa tanggungan, menyiapkan makanan yang layak, berniat, menyerahkan, dan memastikan ada penerima atau amil yang dituju.",
+      "Lakukan secara berurutan: hitung anggota keluarga, siapkan makanan yang layak, berniat, lalu serahkan zakat kepada penerima yang berhak atau amil. Amil adalah petugas yang mengelola zakat.",
       "Komunikasi saat penyerahan membantu amil mengetahui maksud pemberian. Pencatatan menghindari jumlah yang terlewat atau tercatat dua kali.",
     ],
     contohVariasi: [
@@ -202,7 +202,7 @@ export const materiPerTp = {
     rujukan: ["fitri", "hikmahFitri"],
     bacaan: null,
     pengayaan: [
-      "Hikmah zakat berkaitan dengan pemberi dan penerima. Sikap peduli, penyucian dari kekurangan selama puasa, dan pemenuhan kebutuhan makanan dapat dijelaskan bersama.",
+      "Hikmah berarti kebaikan atau manfaat yang dapat dipelajari. Zakat melatih kepedulian, menyucikan orang yang berpuasa, dan membantu kebutuhan makanan penerima.",
       "Perencanaan waktu mencakup waktu menyerahkan dan waktu menyalurkan. Pemberi perlu memberi kesempatan agar amil dapat menunaikan tugasnya.",
     ],
     contohVariasi: [
@@ -215,7 +215,7 @@ export const materiPerTp = {
       pertanyaan:
         "Mengapa perencanaan waktu dan pemahaman hikmah sama-sama penting saat menunaikan zakat fitri?",
       petunjuk:
-        "Hubungkan ketentuan ibadah dengan kesempatan penerima memanfaatkan makanan pada waktunya.",
+        "Pikirkan kapan zakat diberikan dan kapan penerima membutuhkan makanan untuk hari raya.",
     },
   },
   "FIQIH-5.6": {
@@ -235,7 +235,7 @@ export const materiPerTp = {
     ],
     contohVariasi: [
       "Keluarga menyumbangkan perlengkapan kebersihan yang masih layak untuk tempat bersama. Pemberian dipilih karena dapat dipakai penerima.",
-      "Seorang anak membantu menunjukkan jalan dengan sopan kepada orang yang membutuhkan petunjuk. Bantuan nonharta juga dapat menjadi kebaikan.",
+      "Seorang anak membantu menunjukkan jalan dengan sopan kepada orang yang membutuhkan petunjuk. Bantuan tanpa uang atau barang juga dapat menjadi kebaikan.",
     ],
     kesalahanUmum:
       "Menganggap infak dan sedekah hanya sah jika jumlahnya besar, atau menghafal dalil tanpa dapat menjelaskan pesannya.",
@@ -258,7 +258,7 @@ export const materiPerTp = {
     rujukan: ["fitri", "sedekah"],
     bacaan: null,
     pengayaan: [
-      "Gunakan beberapa pembanding: kewajiban, bentuk pemberian, ukuran, waktu, serta penerima. Satu ciri saja belum cukup untuk mengelompokkan semua pemberian.",
+      "Bandingkan apakah pemberian itu wajib atau sukarela. Periksa juga bentuk, jumlah, waktu, dan penerimanya. Jangan menentukan jenis pemberian hanya dari satu ciri.",
       "Infak sukarela dan sedekah dapat dilakukan pada banyak kesempatan. Zakat memiliki ketentuan khusus sehingga tidak diganti oleh pemberian biasa tanpa memperhatikan ketentuan.",
     ],
     contohVariasi: [
@@ -287,7 +287,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Hak kepemilikan dan izin perlu jelas. Barang yang baik untuk diberikan juga harus aman, bersih, dan benar-benar berguna bagi penerima.",
-      "Pemberian yang sopan menjaga martabat penerima. Jangan menjadikan sedekah alasan membuang barang rusak yang tidak dapat dimanfaatkan.",
+      "Berikan bantuan dengan sopan agar penerima tetap merasa dihargai. Jangan menjadikan sedekah alasan membuang barang rusak yang tidak dapat dimanfaatkan.",
     ],
     contohVariasi: [
       "Jaket yang masih hangat dan bersih dapat diberikan dengan izin pemiliknya. Jaket pinjaman harus dikembalikan kepada pemilik, bukan disumbangkan.",
@@ -314,8 +314,8 @@ export const materiPerTp = {
     rujukan: ["sedekah"],
     bacaan: null,
     pengayaan: [
-      "Kebiasaan berbagi dibentuk melalui rencana yang realistis dan dilakukan tanpa paksaan. Kebutuhan pokok tetap diperhatikan.",
-      "Konsistensi, izin penggunaan harta, dan sikap tidak mengungkit pemberian sama pentingnya dengan bentuk bantuan.",
+      "Buat rencana berbagi yang dapat kamu lakukan tanpa paksaan. Tetap perhatikan kebutuhan utama, seperti makanan dan perlengkapan sekolah.",
+      "Biasakan berbagi sesuai kemampuan. Mintalah izin jika memakai uang atau barang milik orang lain. Jangan terus mengingatkan penerima tentang bantuan yang pernah kamu berikan.",
     ],
     contohVariasi: [
       "Seorang anak dan orang tuanya merencanakan pemberian barang layak pakai setiap beberapa waktu, setelah memeriksa kebutuhan keluarga.",
@@ -325,9 +325,9 @@ export const materiPerTp = {
       "Membandingkan nilai diri dari jumlah sumbangan atau memaksa orang lain memberi jumlah yang sama.",
     latihan: {
       pertanyaan:
-        "Buat rencana berbagi selama satu minggu yang sesuai kemampuanmu. Sertakan satu bentuk bantuan nonharta.",
+        "Buat rencana berbagi selama satu minggu yang sesuai kemampuanmu. Sertakan satu bantuan berupa tenaga atau perkataan baik.",
       petunjuk:
-        "Tentukan sumber yang diizinkan, waktu yang realistis, dan manfaat yang diharapkan.",
+        "Tentukan uang atau barang yang boleh dipakai, waktu yang sesuai, dan siapa yang akan terbantu.",
     },
   },
   "FIQIH-5.10": {
@@ -342,8 +342,8 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Manfaat sosial dapat diamati melalui kebutuhan yang terpenuhi, berkurangnya kesulitan, dan tumbuhnya rasa percaya. Hubungan itu memerlukan sikap yang menghargai penerima.",
-      "Bantuan yang diumumkan dengan ejekan dapat melukai perasaan. Nilai cara memberi bersama dengan hasil bantuannya.",
+      "Bantuan dapat memenuhi kebutuhan, mengurangi kesulitan, dan menumbuhkan rasa percaya. Manfaat ini lebih terasa jika kita menghargai orang yang dibantu.",
+      "Bantuan yang diumumkan dengan ejekan dapat melukai perasaan. Perhatikan cara memberi, bukan hanya barang yang diberikan.",
     ],
     contohVariasi: [
       "Membantu tetangga membawa belanjaan mengurangi kesulitannya dan membuka hubungan yang ramah.",
@@ -399,7 +399,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Lembaga pengelola membantu penerimaan, pemeriksaan, pencatatan, dan penyaluran. Singkatan lembaga perlu dihubungkan dengan tugasnya.",
-      "Transparansi dapat dilakukan melalui tanda terima dan laporan yang menjaga data pribadi penerima. Penyaluran dipertanggungjawabkan.",
+      "Petugas memberi tanda terima dan membuat laporan agar pengelolaan zakat dapat diperiksa. Nama, alamat, dan informasi pribadi penerima tetap dijaga.",
     ],
     contohVariasi: [
       "Seorang pembayar meminta tanda terima dan membaca informasi penyaluran agar mengetahui bahwa pemberiannya tercatat.",
@@ -419,14 +419,14 @@ export const materiPerTp = {
     poin: [
       "Pembayar menyerahkan zakat. Petugas penerimaan memeriksa dan menimbang. Petugas pencatatan menulis jumlah serta asal zakat.",
       "Petugas penyaluran menyerahkan zakat kepada penerima berdasarkan daftar yang telah diperiksa.",
-      "Setiap peran dilakukan dengan jujur, tertib, dan menjaga martabat penerima. Jumlah masuk dan keluar harus sesuai catatan.",
+      "Setiap peran dilakukan dengan jujur, tertib, dan menghargai penerima. Jumlah masuk dan keluar harus sesuai catatan.",
     ],
     contoh:
       "Kelompok menerima 22,5 kg dan mencatat penyaluran 15 kg. Mereka menghitung sisa lalu menimbangnya untuk memeriksa kesesuaian.",
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Simulasi melatih pembagian tugas sekaligus pemeriksaan silang. Catatan penerimaan, timbangan, dan penyaluran perlu saling sesuai.",
+      "Simulasi adalah latihan dengan pembagian peran. Setiap petugas memeriksa hasil petugas lain. Jumlah zakat yang diterima, ditimbang, dan disalurkan harus sesuai catatan.",
       "Jika ada selisih, periksa kembali data dan timbangan dengan jujur. Petugas tidak boleh mengubah catatan hanya agar tampak cocok.",
     ],
     contohVariasi: [
@@ -454,12 +454,12 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Tinjau manfaat pada tiga tingkat: perubahan sikap pemberi, terpenuhinya kebutuhan penerima, dan hubungan di masyarakat.",
-      "Bantuan yang tepat sasaran dapat mengurangi sebagian kesenjangan kebutuhan. Dampaknya perlu dijelaskan dengan contoh yang masuk akal, bukan janji bahwa semua masalah langsung hilang.",
+      "Perhatikan tiga manfaat: pemberi belajar peduli, kebutuhan penerima terbantu, dan warga belajar bekerja sama.",
+      "Bantuan yang sesuai kebutuhan dapat meringankan kesulitan. Jelaskan dengan contoh yang masuk akal. Satu bantuan belum tentu menyelesaikan semua masalah.",
     ],
     contohVariasi: [
       "Dukungan perlengkapan sekolah membantu anak mengikuti kegiatan, melatih kepedulian penyumbang, dan menguatkan kerja sama warga.",
-      "Bantuan kebutuhan pokok saat keadaan sulit dapat meringankan beban keluarga, tetapi keberlanjutan dukungan tetap perlu dipikirkan.",
+      "Bantuan kebutuhan pokok saat keadaan sulit dapat meringankan beban keluarga, tetapi warga tetap perlu memikirkan bantuan berikutnya.",
     ],
     kesalahanUmum:
       "Menyebut manfaat hanya bagi pemberi atau beranggapan satu bantuan menyelesaikan seluruh kesulitan masyarakat.",
@@ -481,8 +481,8 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Kepulauan menjelaskan susunan wilayah; maritim menjelaskan peran laut; khatulistiwa berkaitan dengan letak dan iklim. Ketiganya tidak saling menggantikan.",
-      "Laut juga menyediakan habitat, sumber pangan, dan peluang wisata. Pemanfaatannya memerlukan perlindungan lingkungan serta keselamatan.",
+      "Kepulauan berarti wilayah yang terdiri atas banyak pulau. Maritim berkaitan dengan peran laut dalam kehidupan. Khatulistiwa adalah garis khayal yang membagi Bumi menjadi belahan utara dan selatan.",
+      "Laut menjadi habitat atau tempat hidup makhluk hidup. Laut juga menyediakan makanan dan tempat wisata. Saat memanfaatkannya, kita perlu menjaga lingkungan dan keselamatan.",
     ],
     contohVariasi: [
       "Warga sebuah pesisir membudidayakan rumput laut dan mengolah hasilnya. Kegiatan ini memanfaatkan sumber daya laut selain penangkapan ikan.",
@@ -508,15 +508,15 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Letak geografis memengaruhi transportasi, pertemuan budaya, dan pilihan usaha. Pengaruhnya juga bergantung pada sarana serta kemampuan masyarakat.",
-      "Bentang alam yang sama dapat memberi manfaat dan tantangan. Solusi perlu sesuai hambatan, bukan sekadar menambah kegiatan ekonomi.",
+      "Letak suatu daerah memengaruhi cara bepergian, pertemuan budaya, dan jenis usaha. Jalan, pelabuhan, alat transportasi, dan keterampilan warga juga berpengaruh.",
+      "Bentang alam yang sama dapat memberi manfaat dan tantangan. Cara mengatasi masalah harus sesuai penyebabnya. Menambah usaha saja belum tentu cukup.",
     ],
     contohVariasi: [
       "Daerah pegunungan mengembangkan sayuran dan memerlukan jalan yang aman untuk mengantar hasilnya ke pasar.",
       "Kota di persimpangan jalur perjalanan menyediakan jasa penginapan dan perdagangan, sekaligus perlu menjaga ketertiban serta lingkungan.",
     ],
     kesalahanUmum:
-      "Menganggap letak geografis menentukan semua kebiasaan penduduk secara mutlak atau menilai dampaknya hanya dari sisi ekonomi.",
+      "Menganggap letak geografis menentukan semua kebiasaan penduduk tanpa pengaruh hal lain atau menilai dampaknya hanya dari sisi ekonomi.",
     latihan: {
       pertanyaan:
         "Bandingkan satu daerah pesisir dan satu dataran tinggi dalam mata pencaharian, transportasi, serta hubungan sosialnya.",
@@ -537,7 +537,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Jenis usaha dapat dibedakan berdasarkan hasil berupa barang atau pelayanan. Satu rangkaian ekonomi sering melibatkan beberapa jenis kegiatan sekaligus.",
-      "Klasifikasi perlu disertai alasan: apa yang dihasilkan, disalurkan, atau digunakan; bukan hanya nama pekerjaannya.",
+      "Saat mengelompokkan kegiatan ekonomi, jelaskan alasannya. Apa yang dibuat, disalurkan, atau dipakai? Jangan hanya melihat nama pekerjaannya.",
     ],
     contohVariasi: [
       "Pembuat roti menghasilkan barang, pengantar membawa roti ke pelanggan, dan keluarga memakannya. Ada produksi, distribusi, serta konsumsi.",
@@ -592,7 +592,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Gagasan usaha perlu sesuai sumber daya, keterampilan, kebutuhan pembeli, serta kemampuan menghasilkan produk.",
-      "Pertimbangkan biaya, pemasaran, pembagian kerja yang adil, dan keberlanjutan bahan. Usaha yang ramai belum tentu bijak bila merusak lingkungan.",
+      "Pikirkan biaya, cara menjual, dan pembagian tugas yang adil. Pastikan bahan tetap tersedia. Usaha yang laris tetap perlu menjaga lingkungan.",
     ],
     contohVariasi: [
       "Daerah dengan banyak kelapa mengolah tempurung yang bersih menjadi hiasan. Pengrajin memeriksa keamanan hasil, biaya, dan minat pembeli.",
@@ -612,7 +612,7 @@ export const materiPerTp = {
     poin: [
       "Komponen biotik adalah makhluk hidup, seperti tumbuhan, ikan, katak, burung, jamur, dan bakteri.",
       "Komponen abiotik adalah unsur tidak hidup yang memengaruhi kehidupan, seperti air, cahaya, udara, suhu, batu, dan tanah.",
-      "Ekosistem terdiri atas makhluk hidup dan lingkungan tidak hidup yang saling berinteraksi. Perhatikan ciri objek saat mengelompokkannya.",
+      "Ekosistem adalah hubungan antara makhluk hidup dan lingkungan tempat hidupnya. Makhluk hidup memerlukan unsur tidak hidup, seperti air dan cahaya.",
     ],
     contoh:
       "Di kebun, semut dan tanaman kacang adalah makhluk hidup. Suhu udara dan cahaya memengaruhi tempat mereka hidup.",
@@ -620,11 +620,11 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Kelompokkan berdasarkan keadaan hidup, bukan dapat bergerak atau tidak. Tumbuhan tetap biotik meskipun tidak berpindah tempat seperti hewan.",
-      "Unsur abiotik seperti suhu dan cahaya memengaruhi makhluk hidup. Peninggalan makhluk hidup, misalnya daun gugur, perlu dijelaskan keadaannya dengan tepat.",
+      "Unsur abiotik seperti suhu dan cahaya memengaruhi makhluk hidup. Daun kering yang sudah mati berbeda dari daun yang masih hidup pada tumbuhan. Perhatikan keadaan benda saat mengelompokkannya.",
     ],
     contohVariasi: [
       "Di kebun, semut dan tanaman kacang adalah makhluk hidup. Suhu udara dan cahaya memengaruhi tempat mereka hidup.",
-      "Di akuarium, tumbuhan air dan siput berbeda kelompok dari air serta batu hias. Semua komponen itu tetap dapat berinteraksi.",
+      "Di akuarium, tumbuhan air dan siput berbeda kelompok dari air serta batu hias. Makhluk hidup di dalamnya tetap membutuhkan air dan tempat hidup.",
     ],
     kesalahanUmum:
       "Menganggap semua benda diam adalah abiotik atau semua benda yang pernah berasal dari tumbuhan masih hidup.",
@@ -666,20 +666,20 @@ export const materiPerTp = {
   "IPAS-5.13": {
     judul: "Perubahan keseimbangan ekosistem",
     poin: [
-      "Rantai makanan menunjukkan perpindahan energi melalui hubungan makan dan dimakan. Tumbuhan sebagai produsen mendukung konsumen, sedangkan pengurai membantu mengembalikan unsur hara.",
-      "Jika satu populasi berubah, ketersediaan makanan atau banyaknya pemangsa bagi populasi lain dapat berubah. Telusuri hubungan langsung dan tidak langsung.",
+      "Rantai makanan menunjukkan perpindahan energi melalui hubungan makan dan dimakan. Produsen, seperti tumbuhan, membuat makanannya sendiri. Konsumen memperoleh makanan dengan memakan makhluk hidup lain. Pengurai menguraikan sisa makhluk hidup dan mengembalikan zat hara ke lingkungan.",
+      "Populasi adalah kumpulan makhluk hidup sejenis di suatu tempat. Jika jumlahnya berubah, makanan atau jumlah pemangsa makhluk hidup lain dapat ikut berubah. Ikuti hubungan makan dan dimakannya.",
       "Akibat nyata juga dipengaruhi makanan lain, kondisi habitat, dan hubungan dalam jaring-jaring makanan. Jelaskan kemungkinan dampak disertai alasan.",
     ],
     contoh:
-      "Pada kebun sederhana, ulat memakan daun dan burung memakan ulat. Jika jumlah burung menurun, tekanan pada tanaman dapat berubah.",
+      "Pada kebun sederhana, ulat memakan daun dan burung memakan ulat. Jika jumlah burung menurun, jumlah daun yang dimakan ulat dapat berubah.",
     rujukan: [],
     bacaan: null,
     pengayaan: [
       "Jaring-jaring makanan terdiri atas beberapa rantai yang saling berhubungan. Perubahan dapat merambat ke lebih dari satu populasi.",
-      "Saat menganalisis, telusuri penyebab, perubahan pertama, dan akibat lanjutannya. Ketersediaan makanan lain dapat memengaruhi hasil.",
+      "Saat menjelaskan perubahan, cari penyebabnya dahulu. Lalu ikuti akibat pertama dan akibat berikutnya. Periksa juga apakah hewan masih memiliki makanan lain.",
     ],
     contohVariasi: [
-      "Pada kebun sederhana, ulat memakan daun dan burung memakan ulat. Jika jumlah burung menurun, tekanan pada tanaman dapat berubah.",
+      "Pada kebun sederhana, ulat memakan daun dan burung memakan ulat. Jika jumlah burung menurun, jumlah daun yang dimakan ulat dapat berubah.",
       "Kekeringan mengurangi pertumbuhan rumput sehingga hewan pemakan rumput dan pemangsanya dapat ikut terdampak.",
     ],
     kesalahanUmum:
@@ -688,7 +688,7 @@ export const materiPerTp = {
       pertanyaan:
         "Susun rantai makanan yang berbeda dari contoh, lalu jelaskan dua kemungkinan dampak jika salah satu komponennya berkurang.",
       petunjuk:
-        "Mulai dari hubungan langsung, lanjutkan ke hubungan berikutnya, dan sebutkan batas perkiraanmu.",
+        "Mulai dari hubungan langsung, lanjutkan ke hubungan berikutnya, dan sebutkan hal yang masih perlu diperiksa.",
     },
   },
   "IPAS-5.14": {
@@ -750,8 +750,8 @@ export const materiPerTp = {
   "IPAS-5.16": {
     judul: "Sifat zat padat, cair, dan gas",
     poin: [
-      "Zat padat memiliki bentuk dan volume relatif tetap. Es merupakan air dalam wujud padat.",
-      "Zat cair memiliki volume relatif tetap, tetapi bentuk mengikuti wadahnya. Air dalam gelas dan botol dapat berbentuk berbeda walaupun jumlahnya sama.",
+      "Zat padat memiliki bentuk dan volume yang cenderung tetap. Volume adalah banyaknya ruang yang ditempati suatu zat. Es merupakan air dalam wujud padat.",
+      "Zat cair memiliki volume yang cenderung tetap, tetapi bentuk mengikuti wadahnya. Air dalam gelas dan botol dapat berbentuk berbeda walaupun jumlahnya sama.",
       "Gas mengisi ruang yang tersedia; bentuk dan volumenya mengikuti ruang. Uap air merupakan air dalam wujud gas dan tidak tampak sebagai butiran air.",
     ],
     contoh:
@@ -788,7 +788,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Perubahan ukuran, bentuk, atau wujud dapat terjadi tanpa membentuk zat baru. Sifat dapat berubah walaupun jenis zat tetap.",
-      "Tanda seperti bau baru, gas, atau perubahan warna perlu ditafsirkan bersama keadaan peristiwa. Tidak semua perubahan warna adalah reaksi kimia.",
+      "Perhatikan bau baru, gas, atau perubahan warna bersama keadaan saat perubahan terjadi. Tidak semua perubahan warna adalah reaksi kimia.",
     ],
     contohVariasi: [
       "Kertas dipotong menjadi potongan kecil mengalami perubahan bentuk. Kertas yang dibakar menghasilkan zat dan sifat berbeda.",
@@ -815,7 +815,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Pilih teknik sesuai sifat campuran: kelarutan, ukuran partikel, dan tujuan pemisahan. Satu cara tidak cocok untuk semua campuran.",
+      "Pilih cara pemisahan dengan memeriksa campurannya. Apakah bahannya larut? Seberapa kecil butirannya? Bahan apa yang ingin diambil kembali? Satu cara tidak cocok untuk semua campuran.",
       "Penyaringan menahan partikel tertentu, sedangkan penguapan meninggalkan zat terlarut yang tidak ikut menguap. Pemisahan tidak otomatis membuat air layak minum.",
     ],
     contohVariasi: [
@@ -863,20 +863,20 @@ export const materiPerTp = {
     judul: "Air sebagai sumber energi alternatif",
     poin: [
       "Aliran atau jatuhan air dapat memutar turbin. Turbin menggerakkan generator untuk menghasilkan listrik pada pembangkit tenaga air.",
-      "Pemanfaatan ini tidak memerlukan pembakaran bahan bakar fosil saat menghasilkan listrik, sehingga dapat membantu mengurangi emisi dari pembakaran.",
+      "Pemanfaatan ini tidak memerlukan pembakaran bahan bakar fosil saat menghasilkan listrik, sehingga dapat membantu mengurangi gas buangan dari pembakaran.",
       "Pembangkit tetap perlu memperhatikan aliran sungai, habitat, dan kehidupan warga. Energi terbarukan bukan berarti tidak memiliki dampak lingkungan.",
     ],
     contoh:
-      "Pembangkit mikrohidro memanfaatkan aliran yang sesuai untuk memasok listrik skala kecil sambil mempertimbangkan kebutuhan air warga.",
+      "Mikrohidro adalah pembangkit listrik tenaga air berukuran kecil. Alirannya harus sesuai dan kebutuhan air warga tetap diperhatikan.",
     rujukan: [],
     bacaan: null,
     pengayaan: [
       "Rangkaian perubahan energi pada pembangkit ialah energi air menjadi gerak turbin, lalu listrik melalui generator.",
-      "Manfaat pengurangan pembakaran perlu ditimbang bersama dampak bendungan, aliran, dan habitat. Pengelolaan yang tepat menjadi bagian penting pilihan energi.",
+      "Tenaga air dapat mengurangi penggunaan bahan bakar. Namun, bendungan juga dapat mengubah aliran sungai dan tempat hidup hewan. Kedua hal ini perlu dipertimbangkan.",
     ],
     contohVariasi: [
-      "Pembangkit mikrohidro memanfaatkan aliran yang sesuai untuk memasok listrik skala kecil sambil mempertimbangkan kebutuhan air warga.",
-      "Dua lokasi memiliki debit berbeda. Kelayakan pembangkit perlu diteliti, bukan hanya ditentukan karena keduanya mempunyai sungai.",
+      "Mikrohidro adalah pembangkit listrik tenaga air berukuran kecil. Alirannya harus sesuai dan kebutuhan air warga tetap diperhatikan.",
+      "Dua sungai dapat memiliki debit atau banyak air yang mengalir berbeda. Karena itu, pembangkit yang cocok untuk satu sungai belum tentu cocok untuk sungai lainnya.",
     ],
     kesalahanUmum:
       "Menganggap sumber energi terbarukan tidak pernah berdampak pada lingkungan atau mengira semua sungai cocok untuk pembangkit yang sama.",
@@ -904,7 +904,7 @@ export const materiPerTp = {
     ],
     contohVariasi: [
       "Siswa membuat garis waktu dan menuliskan fungsi setiap pertemuan di bawah tanggalnya, lalu menceritakan hubungan antartahap.",
-      "Tiga kartu peristiwa diacak. Siswa menyusunnya kembali berdasarkan kronologi dan menjelaskan alasan urutannya, bukan hanya menghafal letak kartu.",
+      "Tiga kartu peristiwa diacak. Siswa menyusunnya kembali berdasarkan urutan waktu dan menjelaskan alasan urutannya, bukan hanya menghafal letak kartu.",
     ],
     kesalahanUmum:
       "Menukar nama lembaga atau menganggap seluruh proses perumusan selesai dalam satu hari.",
@@ -923,7 +923,7 @@ export const materiPerTp = {
       "Muhammad Yamin dan Soepomo juga menyampaikan pemikiran tentang dasar negara pada sidang BPUPKI. Perumusan Pancasila melibatkan kerja sama banyak tokoh.",
     ],
     contoh:
-      "Kelompok membuat peta tokoh dengan kolom nama, kegiatan, dan kontribusi. Informasi diperiksa dari catatan sejarah yang digunakan di kelas.",
+      "Kelompok membuat peta tokoh dengan kolom nama, kegiatan, dan sumbangan pemikiran. Informasi diperiksa dari catatan sejarah yang digunakan di kelas.",
     rujukan: ["pancasila"],
     bacaan: null,
     pengayaan: [
@@ -931,11 +931,11 @@ export const materiPerTp = {
       "Perumusan dasar negara merupakan kerja bersama. Menghargai satu tokoh tidak berarti mengabaikan sumbangan tokoh yang lain.",
     ],
     contohVariasi: [
-      "Kelompok membuat peta tokoh dengan kolom nama, kegiatan, dan kontribusi. Informasi diperiksa dari catatan sejarah yang digunakan di kelas.",
+      "Kelompok membuat peta tokoh dengan kolom nama, kegiatan, dan sumbangan pemikiran. Informasi diperiksa dari catatan sejarah yang digunakan di kelas.",
       "Dua kartu menyebut penyampaian gagasan dan penyusunan naskah. Kelompok menjelaskan perbedaannya sebelum memasangkan nama tokoh.",
     ],
     kesalahanUmum:
-      "Menyebut nama tanpa dapat menjelaskan kontribusi atau menganggap seorang tokoh menyusun semuanya sendirian.",
+      "Menyebut nama tanpa dapat menjelaskan sumbangannya atau menganggap seorang tokoh menyusun semuanya sendirian.",
     latihan: {
       pertanyaan:
         "Pilih dua tokoh perumus, jelaskan sumbangannya, lalu terangkan mengapa kerja sama mereka penting.",
@@ -968,7 +968,7 @@ export const materiPerTp = {
       pertanyaan:
         "Jelaskan tindakan yang menunjukkan musyawarah dan rela berkorban saat kelompokmu menghadapi keterbatasan waktu.",
       petunjuk:
-        "Sebutkan proses mendengar pendapat dan bentuk kontribusi yang realistis.",
+        "Sebutkan proses mendengar pendapat dan bantuan yang dapat kamu lakukan.",
     },
   },
   "PP-5.4": {
@@ -984,7 +984,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Kenali makna nilai terlebih dahulu, lalu hubungkan dengan tindakan dan alasannya. Satu perilaku bisa mencerminkan beberapa nilai sekaligus.",
-      "Keadilan mempertimbangkan hak, kebutuhan, dan keadaan. Pembagian sama dapat adil pada keadaan yang setara, tetapi tidak selalu cukup pada keadaan berbeda.",
+      "Adil berarti memperhatikan hak, kebutuhan, dan keadaan setiap orang. Kadang pembagian yang sama sudah adil. Namun, orang yang membutuhkan bantuan tambahan perlu mendapat perhatian.",
     ],
     contohVariasi: [
       "Kelompok menyediakan tempat yang mudah dijangkau bagi teman yang kesulitan bergerak. Perlakuan berbeda itu dapat mendukung kesempatan yang adil.",
@@ -1003,7 +1003,7 @@ export const materiPerTp = {
     judul: "Pancasila sebagai satu kesatuan",
     poin: [
       "Kelima sila saling berkaitan. Satu tindakan dapat memuat nilai dari beberapa sila sekaligus.",
-      "Musyawarah harus tetap menghormati martabat setiap orang, menjaga persatuan, dan menghasilkan keputusan yang adil.",
+      "Musyawarah harus tetap menghargai setiap orang, menjaga persatuan, dan menghasilkan keputusan yang adil.",
       "Jangan memakai alasan persatuan untuk membenarkan perlakuan yang merugikan teman. Nilai-nilai Pancasila diterapkan bersama.",
     ],
     contoh:
@@ -1012,7 +1012,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Hubungan antarsila terlihat pada proses dan hasil tindakan. Cara mengambil keputusan serta dampaknya perlu sama-sama sesuai nilai Pancasila.",
-      "Keputusan yang disepakati tetap perlu menghormati martabat manusia dan kebutuhan anggota. Kesepakatan tidak membenarkan perlakuan sewenang-wenang.",
+      "Keputusan bersama harus tetap menghargai setiap orang dan kebutuhan anggota. Walaupun sudah disepakati, keputusan tidak boleh menjadi alasan untuk menindas orang lain.",
     ],
     contohVariasi: [
       "Kelompok merancang kunjungan belajar dengan mendengar pilihan peserta dan menyiapkan akses bagi yang membutuhkan bantuan.",
@@ -1039,8 +1039,8 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Penerapan nilai disesuaikan dengan konteks rumah, sekolah, dan masyarakat. Dasarnya tetap menghormati orang lain serta bertanggung jawab.",
-      "Saat ada kepentingan berbeda, jelaskan kebutuhan setiap pihak, pertimbangkan pilihan, lalu lakukan keputusan yang dapat dipertanggungjawabkan.",
+      "Nilai Pancasila diterapkan sesuai keadaan di rumah, sekolah, dan masyarakat. Dasarnya tetap menghormati orang lain serta bertanggung jawab.",
+      "Saat ada kepentingan berbeda, jelaskan kebutuhan setiap pihak, pertimbangkan pilihan, lalu pilih tindakan yang dapat dijelaskan alasannya.",
     ],
     contohVariasi: [
       "Anggota keluarga menyepakati waktu penggunaan radio agar kegiatan belajar dan waktu istirahat dapat berjalan.",
@@ -1060,7 +1060,7 @@ export const materiPerTp = {
     poin: [
       "Norma adalah aturan atau pedoman perilaku. Norma agama bersumber dari ajaran agama; contohnya melaksanakan ibadah.",
       "Norma kesusilaan berkaitan dengan hati nurani, misalnya berkata jujur. Norma kesopanan berkaitan dengan kebiasaan pergaulan, misalnya berbicara santun.",
-      "Norma hukum ditetapkan oleh lembaga berwenang dan memiliki sanksi resmi. Satu perilaku dapat berkaitan dengan lebih dari satu norma.",
+      "Norma hukum dibuat oleh lembaga yang memiliki tugas dan hak untuk membuatnya. Pelanggarannya dapat dikenai hukuman resmi. Satu perilaku dapat berkaitan dengan lebih dari satu norma.",
     ],
     contoh:
       "Seseorang mengembalikan dompet karena merasa harus jujur; alasannya menonjolkan hati nurani.",
@@ -1080,7 +1080,7 @@ export const materiPerTp = {
       pertanyaan:
         "Buat dua contoh perilaku serupa yang dilakukan dengan alasan berbeda. Jelaskan norma yang paling menonjol dalam tiap contoh.",
       petunjuk:
-        "Perhatikan sumber pedoman dan alasan pelaku melakukan tindakan.",
+        "Perhatikan asal aturan dan alasan orang itu bertindak.",
     },
   },
   "PP-5.8": {
@@ -1178,7 +1178,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Tanggung jawab terhadap kesepakatan mencakup melaksanakan, mengingatkan, dan mengevaluasi. Aturan dapat ditinjau bersama jika keadaan berubah.",
+      "Jalankan kesepakatan, saling ingatkan, dan periksa apakah aturan itu berjalan baik. Jika keadaan berubah, aturan dapat dibahas kembali bersama.",
       "Keberatan disampaikan melalui cara yang disepakati, bukan dengan melanggar diam-diam atau menghukum teman sendiri.",
     ],
     contohVariasi: [
@@ -1198,7 +1198,7 @@ export const materiPerTp = {
     judul: "Urutan Khulafaur Rasyidin",
     poin: [
       "Urutannya ialah Abu Bakar ash-Shiddiq, Umar bin Khattab, Utsman bin Affan, lalu Ali bin Abi Thalib.",
-      "Abu Bakar dipilih melalui musyawarah dan baiat; Umar ditunjuk oleh Abu Bakar setelah berkonsultasi dengan para sahabat.",
+      "Abu Bakar dipilih melalui musyawarah dan baiat. Baiat adalah janji setia untuk menaati pemimpin dalam kebaikan. Umar ditunjuk oleh Abu Bakar setelah meminta pendapat para sahabat.",
       "Utsman dipilih melalui musyawarah tim yang dibentuk Umar; Ali menerima baiat setelah wafatnya Utsman. Cara pemilihan tidak sama, sehingga pasangan nama dan prosesnya perlu dibedakan.",
     ],
     contoh:
@@ -1206,8 +1206,8 @@ export const materiPerTp = {
     rujukan: ["sejarah"],
     bacaan: null,
     pengayaan: [
-      "Khulafaur Rasyidin berarti para khalifah yang mendapat petunjuk. Pelajari urutan kepemimpinan bersama cara memperoleh amanah.",
-      "Musyawarah, penunjukan setelah konsultasi, dan baiat perlu dibedakan. Kesamaan tujuannya adalah tanggung jawab memimpin umat, bukan kesamaan proses persis.",
+      "Khalifah adalah pemimpin umat Islam setelah Rasulullah wafat. Khulafaur Rasyidin berarti para khalifah yang mendapat petunjuk. Pelajari urutan dan cara pemilihannya.",
+      "Musyawarah, penunjukan setelah meminta pendapat, dan baiat perlu dibedakan. Kesamaan tujuannya adalah tanggung jawab memimpin umat, bukan kesamaan proses persis.",
     ],
     contohVariasi: [
       "Garis waktu menempatkan empat khalifah secara berurutan; kartu terpisah menjelaskan proses pemilihan setiap pemimpin.",
@@ -1233,7 +1233,7 @@ export const materiPerTp = {
     rujukan: ["quranAbu"],
     bacaan: null,
     pengayaan: [
-      "Kebijakan Abu Bakar dapat dipahami melalui masalah yang dihadapi: persatuan, ketertiban, dan penjagaan Al-Qur’an.",
+      "Kebijakan adalah keputusan atau tindakan seorang pemimpin. Untuk memahami kebijakan Abu Bakar, pelajari masalah persatuan, ketertiban, dan penjagaan Al-Qur’an pada masa itu.",
       "Dalam penulisan sejarah, bedakan penyebab, keputusan, dan hasil. Pengumpulan Al-Qur’an memerlukan ketelitian terhadap sumber tulisan serta hafalan.",
     ],
     contohVariasi: [
@@ -1262,7 +1262,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Baitul mal berkaitan dengan pengelolaan harta bersama. Keadilan memerlukan aturan penggunaan serta pertanggungjawaban.",
-      "Kalender membantu penanggalan kegiatan dan administrasi. Bedakan peristiwa yang menjadi awal hitungan tahun dengan waktu penetapan sistem kalender.",
+      "Kalender membantu mencatat tanggal kegiatan dan urusan pemerintahan. Peristiwa hijrah menjadi dasar penghitungan tahun. Kalender Hijriah baru ditetapkan kemudian, pada masa Umar.",
     ],
     contohVariasi: [
       "Catatan persediaan bantuan perlu diperiksa agar harta bersama digunakan sesuai kebutuhan masyarakat.",
@@ -1285,7 +1285,7 @@ export const materiPerTp = {
       "Perluasan Masjidil Haram dan Masjid Nabawi berkaitan dengan bertambahnya kebutuhan tempat ibadah. Bedakan penyalinan mushaf dengan perluasan bangunan masjid.",
     ],
     contoh:
-      "Siswa membuat dua cabang peta konsep: pemeliharaan rujukan bacaan dan penyediaan ruang ibadah.",
+      "Siswa membuat dua cabang peta konsep: penjagaan mushaf acuan dan penambahan ruang ibadah.",
     rujukan: ["quranUtsman", "sejarah"],
     bacaan: null,
     pengayaan: [
@@ -1293,7 +1293,7 @@ export const materiPerTp = {
       "Mushaf acuan membantu menjaga kesatuan rujukan; bangunan masjid yang diperluas membantu menampung kebutuhan ibadah. Jangan mencampurkan tujuan kedua kebijakan.",
     ],
     contohVariasi: [
-      "Siswa membuat dua cabang peta konsep: pemeliharaan rujukan bacaan dan penyediaan ruang ibadah.",
+      "Siswa membuat dua cabang peta konsep: penjagaan mushaf acuan dan penambahan ruang ibadah.",
       "Dua uraian kebijakan dibandingkan berdasarkan masalah yang hendak diselesaikan, bukan hanya nama khalifahnya.",
     ],
     kesalahanUmum:
@@ -1364,20 +1364,20 @@ export const materiPerTp = {
   "SEJARAH ISLAM-5.7": {
     judul: "Pengertian dan tujuan futuhat",
     poin: [
-      "Futuhat berarti pembukaan atau penaklukan wilayah dalam sejarah pemerintahan Islam. Peristiwa ini melibatkan perubahan kekuasaan politik.",
+      "Futuhat berarti pembukaan atau penaklukan wilayah dalam sejarah pemerintahan Islam. Pemerintahan yang menguasai wilayah tersebut kemudian berubah.",
       "Dalam TP ini, tujuan yang dipelajari ialah membuka jalan dakwah dan menegakkan keadilan. Penaklukan wilayah tidak sama dengan memaksa setiap penduduk mengganti agama.",
-      "Nilai yang dinilai ialah perlindungan hak penduduk, penepatan perjanjian, dan perlakuan yang adil. Jangan menyamakan seluruh peristiwa sejarah dengan satu contoh ideal.",
+      "Perhatikan apakah hak penduduk dilindungi, janji ditepati, dan orang diperlakukan dengan adil. Setiap peristiwa perlu dipelajari berdasarkan keterangan sejarahnya.",
     ],
     contoh:
-      "Peta konsep membedakan perluasan kekuasaan politik, kegiatan dakwah, dan kehidupan masyarakat setempat.",
+      "Peta konsep membedakan perluasan wilayah pemerintahan, kegiatan dakwah, dan kehidupan masyarakat setempat.",
     rujukan: [],
     bacaan: null,
     pengayaan: [
       "Futuhat dapat dipelajari dari sisi wilayah, pemerintahan, dan pertemuan masyarakat. Perubahan kekuasaan tidak otomatis berarti setiap penduduk segera berpindah agama.",
-      "Nilai dakwah dan keadilan perlu dinilai dari perlindungan hak, penepatan janji, serta perlakuan terhadap penduduk.",
+      "Nilai dakwah dan keadilan perlu dinilai dari perlindungan hak, pelaksanaan janji, serta perlakuan terhadap penduduk.",
     ],
     contohVariasi: [
-      "Peta konsep membedakan perluasan kekuasaan politik, kegiatan dakwah, dan kehidupan masyarakat setempat.",
+      "Peta konsep membedakan perluasan wilayah pemerintahan, kegiatan dakwah, dan kehidupan masyarakat setempat.",
       "Siswa membaca uraian perlindungan penduduk dan menjelaskan bagaimana tindakan pemerintah berkaitan dengan keadilan.",
     ],
     kesalahanUmum:
@@ -1397,7 +1397,7 @@ export const materiPerTp = {
       "Perluasan dimulai pada masa Abu Bakar dan berlanjut pada masa Umar. Cari legenda, arah utara, serta nama wilayah sebelum menunjuk letaknya.",
     ],
     contoh:
-      "Pada peta tanpa warna, siswa mencari Laut Tengah, Afrika bagian timur laut, dan daratan di sebelah timur Irak untuk memberi orientasi.",
+      "Pada peta tanpa warna, siswa mencari Laut Tengah, Afrika bagian timur laut, dan daratan di sebelah timur Irak untuk mengenali letaknya.",
     rujukan: ["sejarah"],
     bacaan: null,
     pengayaan: [
@@ -1405,14 +1405,14 @@ export const materiPerTp = {
       "Bedakan wilayah sejarah dengan batas negara modern. Perluasan berlangsung melalui beberapa tahap dan tidak seluruhnya selesai pada satu masa.",
     ],
     contohVariasi: [
-      "Pada peta tanpa warna, siswa mencari Laut Tengah, Afrika bagian timur laut, dan daratan di sebelah timur Irak untuk memberi orientasi.",
+      "Pada peta tanpa warna, siswa mencari Laut Tengah, Afrika bagian timur laut, dan daratan di sebelah timur Irak untuk mengenali letaknya.",
       "Siswa membuat kartu pasangan wilayah dan peristiwa, lalu memeriksa letaknya melalui arah dan nama kawasan.",
     ],
     kesalahanUmum:
       "Menghafal warna peta sebagai satu-satunya petunjuk atau menganggap batas wilayah sejarah selalu sama dengan negara sekarang.",
     latihan: {
       pertanyaan:
-        "Jelaskan letak Syam, Persia, dan Mesir secara relatif, lalu hubungkan masing-masing dengan perkembangan wilayah yang dipelajari.",
+        "Jelaskan letak Syam, Persia, dan Mesir dibandingkan dengan wilayah di sekitarnya, lalu hubungkan masing-masing dengan perkembangan wilayah yang dipelajari.",
       petunjuk: "Gunakan arah mata angin dan bentang geografis sebagai acuan.",
     },
   },
@@ -1429,7 +1429,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Kebutuhan transportasi dipengaruhi bentuk wilayah. Wilayah kepulauan dan pesisir memerlukan kemampuan pelayaran selain perjalanan darat.",
-      "Armada berhubungan dengan mobilitas, perlindungan, dan hubungan antardaerah. Pelajari fungsi-fungsi tersebut bersama lokasi wilayahnya.",
+      "Armada adalah kumpulan kapal. Kapal membantu perjalanan, menjaga wilayah, dan menghubungkan daerah. Pelajari kegunaannya sambil melihat letak wilayah pada peta.",
     ],
     contohVariasi: [
       "Pada sketsa Laut Tengah, siswa menjelaskan mengapa perjalanan ke sebuah pulau memerlukan sarana berbeda dari perjalanan antarkota di daratan.",
@@ -1466,9 +1466,9 @@ export const materiPerTp = {
       "Menganggap perbedaan agama membolehkan merusak milik orang lain atau mengabaikan kesepakatan perlindungan.",
     latihan: {
       pertanyaan:
-        "Jelaskan hubungan antara amanah, penepatan perjanjian, dan perlindungan penduduk dalam kehidupan bersama.",
+        "Jelaskan hubungan antara amanah, pelaksanaan janji dalam perjanjian, dan perlindungan penduduk dalam kehidupan bersama.",
       petunjuk:
-        "Sebutkan hak yang dijaga dan tindakan yang menunjukkan penepatan janji.",
+        "Sebutkan hak yang dijaga dan tindakan yang menunjukkan pelaksanaan janji.",
     },
   },
   "SEJARAH ISLAM-5.11": {
@@ -1483,7 +1483,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Dampak dapat dibedakan menjadi keagamaan, pengetahuan, ekonomi, dan sosial. Satu perubahan dapat memengaruhi lebih dari satu bidang.",
+      "Perubahan dapat terjadi pada kegiatan agama, pengetahuan, usaha, dan hubungan antarmanusia. Satu perubahan dapat memengaruhi beberapa kegiatan sekaligus.",
       "Perubahan berlangsung bertahap melalui interaksi manusia. Jelaskan prosesnya dan hindari menyimpulkan semua daerah mengalami hasil persis sama.",
     ],
     contohVariasi: [
@@ -1491,7 +1491,7 @@ export const materiPerTp = {
       "Siswa membuat bagan hubungan perjalanan, pertemuan masyarakat, dan perubahan kegiatan tanpa menganggap semuanya terjadi seketika.",
     ],
     kesalahanUmum:
-      "Menyebut dampak tanpa menjelaskan perantaranya atau menganggap perluasan wilayah langsung menghilangkan semua perbedaan.",
+      "Menyebut akibat tanpa menjelaskan bagaimana akibat itu terjadi atau menganggap perluasan wilayah langsung menghilangkan semua perbedaan.",
     latihan: {
       pertanyaan:
         "Pilih dua bidang kehidupan dan jelaskan bagaimana hubungan antardaerah dapat memengaruhinya secara bertahap.",
@@ -1516,7 +1516,7 @@ export const materiPerTp = {
     ],
     contohVariasi: [
       "Kain tenun memiliki tekstur nyata, sedangkan gambar tenun pada kertas dapat menampilkan kesan tekstur melalui garis.",
-      "Gambar lingkaran yang diberi gelap-terang dapat mengesankan bola, meskipun medianya tetap dua dimensi.",
+      "Lingkaran yang diberi warna gelap dan terang dapat terlihat seperti bola. Namun, gambar pada kertas tetap datar.",
     ],
     kesalahanUmum:
       "Menyamakan kesan volume dalam gambar dengan benda yang benar-benar memiliki volume, atau menganggap tekstur hanya dapat dilihat.",
@@ -1539,7 +1539,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Keseimbangan dapat simetris atau tidak simetris. Susunan berbeda tetap dapat seimbang melalui pengaturan ukuran, jarak, warna, dan ruang kosong.",
+      "Simetris berarti susunan kiri dan kanan tampak seperti cermin. Susunan yang tidak simetris juga dapat seimbang. Caranya dengan mengatur ukuran, jarak, warna, dan ruang kosong.",
       "Penekanan dapat memakai kontras, tetapi keduanya berbeda: penekanan berkaitan dengan pusat perhatian, sedangkan kontras dengan perbedaan yang terlihat.",
     ],
     contohVariasi: [
@@ -1559,15 +1559,15 @@ export const materiPerTp = {
     judul: "Menguji alat dan bahan gambar",
     poin: [
       "Pensil dapat menghasilkan garis tipis, tebal, terang, atau gelap sesuai tekanan dan cara mengarsir.",
-      "Krayon cenderung memberi sapuan pekat, spidol memberi garis tegas, sedangkan cat air dapat menghasilkan sapuan transparan.",
-      "Uji satu perubahan pada tiap percobaan. Pada cat air, menambah air secukupnya membuat warna lebih transparan; jangan membasahi kertas sampai rusak.",
+      "Krayon cenderung memberi sapuan pekat, spidol memberi garis tegas, sedangkan cat air dapat menghasilkan sapuan warna yang tembus pandang.",
+      "Uji satu perubahan pada tiap percobaan. Pada cat air, menambah air secukupnya membuat warna lebih tembus pandang; jangan membasahi kertas sampai rusak.",
     ],
     contoh:
       "Spidol dicoba dengan garis sejajar dan garis berpotongan untuk membandingkan pola gelap-terang, tanpa menekan sampai ujung rusak.",
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Alat yang sama dapat menghasilkan jejak berbeda ketika arah, tekanan, sudut, atau kadar bahan diubah. Bandingkan percobaan secara teratur.",
+      "Hasil alat gambar yang sama bisa berbeda. Coba ubah arah garis, tekanan tangan, posisi alat, atau banyak bahan yang dipakai. Bandingkan hasilnya satu per satu.",
       "Catat alat, perlakuan, dan hasil. Jika beberapa hal diubah sekaligus, penyebab perbedaan hasil akan lebih sulit dijelaskan.",
     ],
     contohVariasi: [
@@ -1578,9 +1578,9 @@ export const materiPerTp = {
       "Menyebut teknik tanpa menjelaskan langkahnya, atau mengubah terlalu banyak hal sehingga hasil sulit dibandingkan.",
     latihan: {
       pertanyaan:
-        "Pilih dua alat gambar dan rancang dua perlakuan untuk masing-masing. Jelaskan hasil apa yang ingin dibandingkan.",
+        "Pilih dua alat gambar. Coba dua cara memakai setiap alat, misalnya tekanan ringan dan kuat. Jelaskan hasil yang ingin kamu bandingkan.",
       petunjuk:
-        "Untuk setiap alat, tuliskan perubahan perlakuan dan sifat jejak yang akan diamati.",
+        "Tuliskan cara memakai setiap alat dan perubahan garis atau warna yang ingin diamati.",
     },
   },
   "SRUPA-5.4": {
@@ -1624,7 +1624,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Karya pilihan sendiri menghubungkan tema, unsur, prinsip, dan teknik. Pilihan itu perlu tampak pada hasil, bukan hanya disebut dalam penjelasan.",
-      "Refleksi dapat membahas hal yang berhasil, bagian yang perlu diperbaiki, dan kemungkinan teknik lain yang masih sesuai gagasan.",
+      "Setelah berkarya, ceritakan bagian yang sudah berhasil dan yang perlu diperbaiki. Pikirkan juga cara lain untuk membuat karya sesuai gagasanmu.",
     ],
     contohVariasi: [
       "Tema perjalanan diwujudkan dengan garis berkelok, bidang berulang, dan teknik gambar spidol agar jejak jalan terlihat tegas.",
@@ -1708,7 +1708,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Motif dapat dikembangkan dari benda sehari-hari, misalnya pagar, roda, atau alat makan. Bentuk hasil pengamatan boleh disederhanakan.",
-      "Pengembangan imajinasi harus tetap mempertahankan aturan ritme yang dipilih agar hubungan antarbagian terbaca.",
+      "Kamu boleh mengubah bentuk sesuai imajinasi. Tetap ikuti aturan pengulangan yang dipilih agar polanya terlihat jelas.",
     ],
     contohVariasi: [
       "Bentuk roda diamati lalu disederhanakan menjadi motif lengkung berulang pada rancangan sampul.",
@@ -1791,7 +1791,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Komposisi meliputi letak, jarak, tumpang tindih, ukuran, dan ruang kosong. Keputusan itu memengaruhi keterbacaan serta pusat perhatian.",
+      "Komposisi meliputi letak, jarak, tumpang tindih, ukuran, dan ruang kosong. Penataan ini membantu orang melihat bentuk benda dan bagian utama dengan jelas.",
       "Ruang kosong dapat membantu keseimbangan; tidak harus diisi seluruhnya. Periksa hubungan objek dengan batas bidang gambar.",
     ],
     contohVariasi: [
@@ -1818,7 +1818,7 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Pengukuran visual memerlukan posisi mata, jarak pandang, dan lengan yang relatif tetap. Perubahan posisi dapat mengubah perbandingan yang terlihat.",
+      "Saat mengukur dengan melihat, jaga posisi mata, jarak ke benda, dan lenganmu. Jika posisi berubah, ukuran benda yang terlihat juga dapat berubah.",
       "Setelah mengukur, tentukan batas susunan pada bidang sebelum merinci objek. Proporsi dan komposisi diperiksa bersama.",
     ],
     contohVariasi: [
@@ -1874,8 +1874,8 @@ export const materiPerTp = {
     rujukan: [],
     bacaan: null,
     pengayaan: [
-      "Pemilihan objek dapat mencerminkan minat tanpa mengabaikan pengamatan. Keputusan pribadi tetap dapat dijelaskan dengan alasan visual.",
-      "Evaluasi mencakup proporsi, komposisi, dan kesesuaian hasil dengan tujuan. Perbaikan bukan sekadar menambah hiasan.",
+      "Pemilihan objek dapat mencerminkan minat tanpa mengabaikan pengamatan. Jelaskan pilihanmu berdasarkan bentuk, warna, ukuran, atau letak benda yang terlihat.",
+      "Periksa perbandingan ukuran, susunan benda, dan kesesuaian gambar dengan rencanamu. Memperbaiki gambar tidak selalu berarti menambah hiasan.",
     ],
     contohVariasi: [
       "Siswa yang menyukai memasak mengamati talenan dan pengaduk, lalu memilih sudut pandang agar kedua bentuk terbaca.",
@@ -1885,7 +1885,7 @@ export const materiPerTp = {
       "Mengira karya mandiri tidak memerlukan perencanaan atau semua perubahan pada akhir gambar pasti memperbaiki komposisi.",
     latihan: {
       pertanyaan:
-        "Pilih dua objek sesuai minatmu. Jelaskan alasan pemilihan, ukuran relatif, susunan, dan satu cara mengevaluasi sketsanya.",
+        "Pilih dua objek sesuai minatmu. Jelaskan alasan pemilihan, perbandingan ukuran, susunan, dan satu cara memeriksa sketsanya.",
       petunjuk:
         "Hubungkan alasan dengan ciri objek dan keputusan yang tampak pada gambar.",
     },
@@ -1931,7 +1931,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Nama barang dan jumlah harus dibaca sebagai satu pasangan. Tanda daftar atau urutan baris tidak menentukan mana yang buah dan mana yang sayur.",
-      "Saat memeriksa daftar, bandingkan kebutuhan dengan setiap entri. Kesalahan dapat berupa barang hilang, barang berlebih, jumlah salah, atau satuan tidak sesuai.",
+      "Saat memeriksa daftar, bandingkan kebutuhan dengan setiap barang yang tertulis. Kesalahan dapat berupa barang hilang, barang berlebih, jumlah salah, atau satuan tidak sesuai.",
     ],
     contohVariasi: [
       "Daftar kebutuhan kegiatan: 8 guavas, 3 cucumbers, 1 cabbage. Pembaca memeriksa tiap entri secara terpisah sebelum berbelanja.",
@@ -2004,7 +2004,7 @@ export const materiPerTp = {
   "BING-5.6": {
     judul: "Reading kitchen locations",
     poin: [
-      "In berarti di dalam; on berarti di atas permukaan; under berarti di bawah. Preposisi menjelaskan letak benda terhadap benda lain.",
+      "In berarti di dalam; on berarti di atas permukaan; under berarti di bawah. Preposisi adalah kata depan yang menjelaskan letak benda dibandingkan dengan benda lain.",
       "Baca nama benda dan tempatnya. Gunakan is untuk satu benda dan are untuk benda jamak.",
       "Jika pernyataan salah, tulis kembali letak yang sesuai dengan teks. Perbaikan harus memiliki alasan berdasarkan informasi yang dibaca.",
     ],
@@ -2013,8 +2013,8 @@ export const materiPerTp = {
     rujukan: ["inggris"],
     bacaan: null,
     pengayaan: [
-      "Hubungan letak dapat bertingkat: satu benda di dalam benda lain yang berada di suatu tempat. Baca setiap hubungan secara terpisah.",
-      "Tambahkan next to untuk di sebelah dan between untuk di antara dua acuan. Mengubah benda acuan dapat mengubah kalimat yang benar meskipun objeknya sama.",
+      "Satu benda bisa berada di dalam wadah yang diletakkan di tempat lain. Misalnya, sendok berada di dalam cangkir, lalu cangkir ada di atas meja. Periksa letak setiap benda satu per satu.",
+      "Tambahkan next to untuk di sebelah dan between untuk di antara dua acuan. Benda acuan adalah benda pembanding letak. Sendok bisa berada di dalam cangkir sekaligus di atas meja. Kalimatnya mengikuti benda yang menjadi pembanding.",
     ],
     contohVariasi: [
       "“The lunch box is in the bag. The bag is under the bench.” Hubungan pertama menjelaskan kotak bekal terhadap tas; hubungan kedua menjelaskan tas terhadap bangku.",
@@ -2041,7 +2041,7 @@ export const materiPerTp = {
     bacaan: null,
     pengayaan: [
       "Go past berarti melewati suatu penanda. After dan before membantu mengurutkan petunjuk. Pastikan apakah belokan dilakukan sebelum atau sesudah penanda.",
-      "Untuk rute alternatif, hubungkan tujuan, jalan yang tersedia, dan bagian yang tidak dapat dilalui. Mengulang rute yang tertutup belum memberi alternatif.",
+      "Rute alternatif berarti jalan lain menuju tempat yang sama. Periksa jalan yang terbuka dan yang tertutup. Pilih jalan yang tetap sampai ke tujuan.",
     ],
     contohVariasi: [
       "“Go past the bakery, then turn left at the bridge. The museum is on your right.” Pendengar dapat memastikan: “After the bakery, do I turn at the bridge?”",
@@ -2068,7 +2068,7 @@ export const materiPerTp = {
     rujukan: ["inggris"],
     bacaan: null,
     pengayaan: [
-      "Kalimat letak memerlukan subjek, is/are, preposisi, dan tempat acuan. Gunakan are jika benda yang dibicarakan lebih dari satu.",
+      "Untuk menulis letak, sebutkan benda, is/are, kata depan, lalu tempatnya. Contoh: The spoon is in the cup. Gunakan are jika bendanya lebih dari satu.",
       "Untuk between, sebutkan dua acuan: between the jar and the basket. Posisi kiri-kanan bergantung pada sudut pandang yang digunakan.",
     ],
     contohVariasi: [
@@ -2102,7 +2102,7 @@ export const materiPerTp = {
     },
     pengayaan: [
       "Waktu berbuka ditentukan oleh masuknya waktu Magrib setempat, bukan hanya rasa lapar atau perubahan tampilan langit. Jadwal perlu sesuai lokasi.",
-      "Berdoa dengan syukur, memakai yang tersedia, dan tidak berlebihan adalah bagian pembiasaan. Pelajari makna bacaan agar doa tidak sekadar dihafalkan.",
+      "Biasakan berdoa dengan rasa syukur dan makan secukupnya dari makanan yang tersedia. Pelajari arti doa agar kamu memahami bacaanmu.",
     ],
     contohVariasi: [
       "Saat berada di kota lain, keluarga memeriksa jadwal setempat dan tidak memakai begitu saja jadwal dari rumah.",
@@ -2157,8 +2157,8 @@ export const materiPerTp = {
     rujukan: ["majelis"],
     bacaan: null,
     pengayaan: [
-      "Keutamaan majelis dzikir berkaitan dengan kegiatan mengingat Allah serta adab pesertanya. Kehadiran fisik perlu disertai perhatian dan penghormatan.",
-      "Bedakan manfaat yang dijelaskan dalam dalil dengan fasilitas yang mungkin tersedia pada suatu acara. Keduanya bukan ukuran yang sama.",
+      "Keutamaan majelis dzikir berkaitan dengan kegiatan mengingat Allah serta adab pesertanya. Saat hadir, dengarkan dengan baik dan hormati orang yang berbicara.",
+      "Dalil adalah keterangan dari Al-Qur’an atau hadis yang menjadi dasar ajaran. Keutamaan majelis dijelaskan dalam dalil, bukan ditentukan oleh makanan atau hadiah yang disediakan.",
     ],
     contohVariasi: [
       "Peserta mengikuti pembelajaran Al-Qur’an dengan menyimak, menjaga ketenangan, dan bertanya secara sopan ketika diberi kesempatan.",
@@ -2185,7 +2185,7 @@ export const materiPerTp = {
     rujukan: ["tidur"],
     bacaan: null,
     pengayaan: [
-      "Pelajari nama dzikir, lafaz, makna, dan hitungannya sebagai informasi yang saling berkaitan. Tasbih menyucikan, tahmid memuji, takbir mengagungkan, dan tahlil menegaskan tauhid.",
+      "Pelajari nama dzikir, lafaz, makna, dan hitungannya sebagai informasi yang saling berkaitan. Tasbih menyatakan Allah Mahasuci, tahmid memuji Allah, dan takbir menyatakan Allah Mahabesar. Tahlil menyatakan hanya Allah yang berhak disembah.",
       "Hitungan dibaca sesuai rangkaian yang dipelajari. Memahami makna membantu membedakan bacaan, bukan sekadar mengingat urutan bunyinya.",
     ],
     contohVariasi: [

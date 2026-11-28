@@ -119,3 +119,11 @@ Cakupan dipetakan ke 77 TP dan tingkat kognitif pada 140 indikator. Kode Inggris
 - mobile-native: tidak ada tinggi tetap yang memotong isi; gulir vertikal tetap bekerja; summary tidak memulai swipe kartu; tombol memiliki ukuran yang memadai.
 - Pemeriksaan 360px dan 1440px tidak menemukan overflow horizontal. Console pada alur pemeriksaan tidak mencatat error atau warning.
 - Uji HP fisik dan skor Lighthouse masih belum terverifikasi sebagaimana batas pemeriksaan sebelumnya. Tidak dibuat klaim baru mengenai kedua hal itu.
+
+## Perataan teks dan keterbacaan kelas 5
+
+Isi materi, contoh, latihan, petunjuk, TP, dan indikator diratakan kiri-kanan dengan baris terakhir rata kiri. Judul kartu dan bacaan Arab berada di tengah. Label bagian dan kontrol buka-tutup tetap rata awal agar mudah dipindai. Tabel cetak memakai isi TP/indikator rata kiri-kanan serta kepala kolom, nomor, level, dan tanda tangan di tengah.
+
+Seluruh 77 materi ditinjau dari pilihan kata dan petunjuk kegiatannya. Kalimat abstrak disederhanakan; istilah seperti populasi, habitat, volume, baiat, kebijakan, simetris, dan rute alternatif diberi penjelasan konkret. Latihan penalaran dan cakupan TP dipertahankan. Teks TP/indikator sumber, bacaan Arab, dan angka hitungan tidak diubah. Penilaian keterbacaan ini merupakan tinjauan editorial; belum diuji langsung bersama siswa kelas 5.
+
+Pemeriksaan: 77 kartu memakai perataan yang sesuai; 154 contoh tetap unik; tampilan browser 375 × 812, 812 × 375, dan 1440 × 1000 tidak meluber horizontal. Bacaan Arab, sisi indikator, dan pratinjau cetak diperiksa. Pemeriksaan konten dan build Vite lulus. Perilaku pada ponsel fisik belum diverifikasi.
