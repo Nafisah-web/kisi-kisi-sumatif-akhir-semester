@@ -3741,3 +3741,7 @@ footer > span {
 .indicator-copy > span:not(.badge) {
   align-self: stretch;
 }
+
+.signatures > p:only-child {
+  margin-inline-start: auto;
+}

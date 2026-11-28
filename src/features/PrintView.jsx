@@ -76,14 +76,6 @@ export default function PrintView({ scope, preview, onClose }) {
             </table>
             <div className="signatures">
               <p>
-                Mengetahui, Kepala Sekolah
-                <br />
-                <br />
-                <br />
-                <br />
-                {s.kepala}
-              </p>
-              <p>
                 Konawe, ………………
                 <br />
                 Guru
