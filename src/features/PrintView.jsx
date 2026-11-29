@@ -74,17 +74,6 @@ export default function PrintView({ scope, preview, onClose }) {
                 )}
               </tbody>
             </table>
-            <div className="signatures">
-              <p>
-                Konawe, ………………
-                <br />
-                Guru
-                <br />
-                <br />
-                <br />
-                {s.guru}
-              </p>
-            </div>
           </section>
         ))}
     </div>
